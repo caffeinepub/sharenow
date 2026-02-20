@@ -1,0 +1,59 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fix chat messaging functionality",
+  "requirements": [
+    {
+      "id": "REQ-16",
+      "summary": "Fix chat messaging functionality for sending and receiving messages in individual and group conversations with proper UI updates and error handling",
+      "acceptanceCriteria": [
+        "Users can successfully send text messages in individual chats",
+        "Users can successfully send text messages in group chats",
+        "Sent messages appear immediately in the conversation view",
+        "Messages persist after page refresh",
+        "Error messages are displayed if message sending fails",
+        "Message input field clears after successful send"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ConversationScreen.tsx",
+          "operation": "modify",
+          "description": "Fix message sending functionality by ensuring the useSendMessage mutation properly triggers backend calls with correct parameters (chatId, messageType). Add optimistic UI updates to immediately display sent messages before backend confirmation. Implement proper error state handling with user-facing error messages displayed via toast or inline alerts. Ensure the message input field clears after successful send. Add loading states during message transmission. Verify that the component correctly handles both text and voice message types. Ensure messages are properly displayed after page refresh by checking that getChatMessages query refetches correctly."
+        },
+        {
+          "path": "frontend/src/hooks/useChats.ts",
+          "operation": "modify",
+          "description": "Fix the useSendMessage mutation to correctly invoke actor.sendMessage with proper parameters including messageId generation, chatId, and messageType. Implement automatic query invalidation for ['chatMessages', chatId] after successful message send to trigger refetch. Add proper error handling that catches backend authorization errors and returns meaningful error objects. Implement optimistic updates using queryClient.setQueryData to instantly show sent messages in the UI before backend confirmation. Ensure the mutation properly handles both text messages (MessageType with __kind__: 'text') and voice messages. Add retry logic for failed sends if appropriate."
+        },
+        {
+          "path": "frontend/src/components/VoiceMessageRecorder.tsx",
+          "operation": "modify",
+          "description": "Verify that voice message sending integrates correctly with the fixed useSendMessage mutation. Ensure the component properly constructs MessageType objects with __kind__: 'voice' and the voice ExternalBlob. Add error handling to display recording or sending failures to the user. Ensure the component clears its state after successful voice message send."
+        }
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "summary": "Verify and fix frontend chat hooks and ConversationScreen integration with proper mutation status handling and cache invalidation",
+      "acceptanceCriteria": [
+        "useSendMessage mutation successfully triggers backend calls",
+        "Chat messages query refetches after successful message send",
+        "Loading states are properly displayed during message sending",
+        "Error states are caught and displayed to the user",
+        "Optimistic updates work correctly for instant message display"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useChats.ts",
+          "operation": "modify",
+          "description": "Review and enhance the useChats hooks to ensure robust error handling throughout all chat operations. Verify that useGetChatMessages properly fetches messages for a given chatId and handles empty states. Ensure useSendMessage returns proper loading/error/success states that can be consumed by UI components. Add proper TypeScript types for all mutation and query return values. Implement query key management to prevent stale data issues. Add logging for debugging message send failures during development."
+        },
+        {
+          "path": "frontend/src/pages/ConversationScreen.tsx",
+          "operation": "modify",
+          "description": "Integrate ConversationScreen with the fixed useChats hooks by properly consuming mutation states (isLoading, isError, error) from useSendMessage. Display loading spinners or disabled states on the send button while message transmission is in progress. Show error messages to users when message sending fails using toast notifications or inline error displays. Implement optimistic UI updates by immediately adding the sent message to the message list display before backend confirmation. Ensure the message list scrolls to the latest message after send. Verify that the component properly re-renders when chat messages query data changes after successful send."
+        }
+      ]
+    }
+  ]
+}

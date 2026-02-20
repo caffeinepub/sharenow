@@ -1,0 +1,79 @@
+{
+  "kind": "build_request",
+  "title": "Fix chat messaging functionality",
+  "projectName": "ShareNow",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-16",
+      "text": "Investigate and fix the chat messaging functionality that is currently not working. Verify that messages can be sent and received in both individual and group conversations. Ensure the ConversationScreen properly displays sent messages, updates the message list in real-time, and handles message sending errors gracefully.",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "Are bhai chating option kam nai kar rahai"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can successfully send text messages in individual chats",
+        "Users can successfully send text messages in group chats",
+        "Sent messages appear immediately in the conversation view",
+        "Messages persist after page refresh",
+        "Error messages are displayed if message sending fails",
+        "Message input field clears after successful send"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Verify that the backend chat endpoints (createChat, sendMessage) are functioning correctly and returning appropriate responses. Check for any authentication issues, permission problems, or data validation errors that might prevent messages from being sent or received.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ]
+      },
+      "acceptanceCriteria": [
+        "sendMessage endpoint accepts and stores messages correctly",
+        "createChat endpoint successfully creates new conversations",
+        "All chat operations properly validate user authentication",
+        "Backend returns meaningful error messages for failed operations",
+        "Chat data is correctly persisted in stable storage"
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Check the frontend chat hooks (useChats) and ensure they correctly handle message sending, error states, and cache invalidation. Verify that the ConversationScreen component properly integrates with these hooks and updates the UI based on mutation status.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ]
+      },
+      "acceptanceCriteria": [
+        "useSendMessage mutation successfully triggers backend calls",
+        "Chat messages query refetches after successful message send",
+        "Loading states are properly displayed during message sending",
+        "Error states are caught and displayed to the user",
+        "Optimistic updates work correctly for instant message display"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify the Internet Identity authentication system",
+    "Preserve existing chat UI components and styling",
+    "Maintain compatibility with group chat and voice message features",
+    "Keep the single-actor backend architecture intact"
+  ],
+  "nonGoals": [
+    "Adding new chat features beyond fixing the current functionality",
+    "Redesigning the chat interface",
+    "Modifying the chat theme system",
+    "Changes to voice/video calling features"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

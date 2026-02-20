@@ -1,0 +1,244 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "ShareNow - a social media mobile app for sharing photos, videos, and notes with chat functionality (group chat, voice messages, calls, privacy settings), multi-language support (Indian languages), customizable AI themes, and 24/7 help service. Modern dark theme with purple/blue/pink gradients.",
+  "architectural_notes": [
+    "Mobile app design with gradient color scheme (purple, blue, pink)",
+    "Dark theme UI/UX approach throughout",
+    "Multi-language support for Indian languages",
+    "Social media functionality: photo/video/note sharing + chat",
+    "Group chat support for multiple participants",
+    "Voice/video calling integration",
+    "Voice message recording and playback",
+    "AI-powered theme customization",
+    "24/7 automated help/support system"
+  ],
+  "known_issues": [
+    "Chat functionality not working properly - user reported issue with messaging feature"
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-create-a-home-feed-screen-displaying-a-scrollable-list-of-posts-with-photos-videos-and-text-notes-each-post-should-show-user-avatar-username-timestamp-content-and-interaction-buttons-like-comment-share-apply-dark-theme-with-purple-blue-pink-gradient-accents",
+      "title": "Create a home feed screen displaying a scrollable list of posts with photos, videos, and text notes. Each post should show user avatar, username, timestamp, content, and interaction buttons (like, comment, share). Apply dark theme with purple/blue/pink gradient accents.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-upload-screen-that-allows-users-to-select-and-upload-photos-videos-or-create-text-notes-include-a-content-type-selector-preview-area-caption-input-field-and-publish-button-style-with-dark-theme-and-gradient-accents",
+      "title": "Create an upload screen that allows users to select and upload photos, videos, or create text notes. Include a content type selector, preview area, caption input field, and publish button. Style with dark theme and gradient accents.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-chat-screen-showing-a-list-of-conversations-with-friends-each-conversation-entry-should-display-friend-s-avatar-name-last-message-preview-and-timestamp-apply-dark-theme-with-gradient-accents",
+      "title": "Create a chat screen showing a list of conversations with friends. Each conversation entry should display friend's avatar, name, last message preview, and timestamp. Apply dark theme with gradient accents.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-profile-screen-displaying-user-information-including-profile-picture-username-bio-post-count-follower-count-and-a-grid-of-user-s-posts-include-edit-profile-button-style-with-dark-theme-and-gradient-elements",
+      "title": "Create a profile screen displaying user information including profile picture, username, bio, post count, follower count, and a grid of user's posts. Include edit profile button. Style with dark theme and gradient elements.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-language-selection-screen-that-allows-users-to-choose-from-multiple-indian-languages-hindi-tamil-telugu-bengali-marathi-gujarati-kannada-malayalam-punjabi-display-languages-in-a-list-or-grid-format-with-language-names-in-both-english-and-native-script-style-with-dark-theme-and-gradient-accents",
+      "title": "Create a language selection screen that allows users to choose from multiple Indian languages (Hindi, Tamil, Telugu, Bengali, Marathi, Gujarati, Kannada, Malayalam, Punjabi). Display languages in a list or grid format with language names in both English and native script. Style with dark theme and gradient accents.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-navigation-system-that-allows-users-to-switch-between-all-five-screens-home-feed-upload-chat-profile-language-selection-use-a-bottom-navigation-bar-for-primary-screens-and-appropriate-transitions-apply-consistent-dark-theme-with-purple-blue-pink-gradient-styling-across-all-navigation-elements",
+      "title": "Implement a navigation system that allows users to switch between all five screens (home feed, upload, chat, profile, language selection). Use a bottom navigation bar for primary screens and appropriate transitions. Apply consistent dark theme with purple/blue/pink gradient styling across all navigation elements.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-minimal-dark-theme-design-across-all-screens-using-purple-blue-and-pink-gradient-colors-as-specified-ensure-consistent-typography-spacing-and-component-styling-throughout-the-mobile-app-interface",
+      "title": "Apply a cohesive minimal dark theme design across all screens using purple, blue, and pink gradient colors as specified. Ensure consistent typography, spacing, and component styling throughout the mobile app interface.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-reels-section-to-the-app-that-displays-short-form-vertical-video-content-similar-to-instagram-reels-include-a-dedicated-screen-with-full-screen-video-player-swipe-gestures-for-navigation-between-reels-user-information-overlay-and-interaction-buttons-like-comment-share-style-consistently-with-the-existing-dark-theme-and-gradient-accents",
+      "title": "Add a Reels section to the app that displays short-form vertical video content similar to Instagram Reels. Include a dedicated screen with full-screen video player, swipe gestures for navigation between reels, user information overlay, and interaction buttons (like, comment, share). Style consistently with the existing dark theme and gradient accents.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-group-chat-functionality-that-allows-multiple-users-to-participate-in-a-single-conversation-add-the-ability-to-create-group-chats-add-remove-members-view-group-member-list-and-display-group-name-and-avatar-update-the-chat-screen-to-distinguish-between-individual-and-group-conversations",
+      "title": "Implement group chat functionality that allows multiple users to participate in a single conversation. Add the ability to create group chats, add/remove members, view group member list, and display group name and avatar. Update the chat screen to distinguish between individual and group conversations.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-privacy-settings-for-chat-conversations-including-options-to-control-who-can-message-the-user-who-can-see-online-status-read-receipts-toggle-and-typing-indicators-toggle-create-a-privacy-settings-screen-accessible-from-the-profile-or-settings-area",
+      "title": "Add privacy settings for chat conversations including options to control who can message the user, who can see online status, read receipts toggle, and typing indicators toggle. Create a privacy settings screen accessible from the profile or settings area.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-voice-and-video-calling-functionality-within-chat-conversations-add-call-buttons-to-individual-and-group-chat-screens-include-call-interface-with-controls-for-mute-speaker-video-toggle-and-end-call-display-caller-information-and-connection-status-during-calls",
+      "title": "Implement voice and video calling functionality within chat conversations. Add call buttons to individual and group chat screens. Include call interface with controls for mute, speaker, video toggle, and end call. Display caller information and connection status during calls.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-voice-message-recording-and-playback-functionality-to-the-chat-interface-include-a-microphone-button-that-users-can-press-and-hold-to-record-voice-messages-visual-feedback-during-recording-and-playback-controls-for-received-voice-messages-with-waveform-visualization-and-duration-display",
+      "title": "Add voice message recording and playback functionality to the chat interface. Include a microphone button that users can press and hold to record voice messages, visual feedback during recording, and playback controls for received voice messages with waveform visualization and duration display.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-customizable-ai-powered-chat-themes-that-allow-users-to-personalize-their-chat-interface-appearance-include-a-theme-selection-screen-with-multiple-ai-generated-theme-options-featuring-different-color-schemes-backgrounds-and-visual-styles-apply-selected-themes-to-chat-bubbles-backgrounds-and-ui-elements-while-maintaining-readability",
+      "title": "Create customizable AI-powered chat themes that allow users to personalize their chat interface appearance. Include a theme selection screen with multiple AI-generated theme options featuring different color schemes, backgrounds, and visual styles. Apply selected themes to chat bubbles, backgrounds, and UI elements while maintaining readability.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-24-7-help-and-support-service-accessible-from-the-app-create-a-help-center-screen-with-faqs-contact-support-option-live-chat-support-button-and-help-topics-add-a-persistent-help-support-icon-in-the-navigation-or-settings-area-that-provides-immediate-access-to-assistance",
+      "title": "Implement a 24/7 help and support service accessible from the app. Create a help center screen with FAQs, contact support option, live chat support button, and help topics. Add a persistent help/support icon in the navigation or settings area that provides immediate access to assistance.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-investigate-and-fix-the-chat-messaging-functionality-that-is-currently-not-working-verify-that-messages-can-be-sent-and-received-in-both-individual-and-group-conversations-ensure-the-conversationscreen-properly-displays-sent-messages-updates-the-message-list-in-real-time-and-handles-message-sending-errors-gracefully",
+      "title": "Investigate and fix the chat messaging functionality that is currently not working. Verify that messages can be sent and received in both individual and group conversations. Ensure the ConversationScreen properly displays sent messages, updates the message list in real-time, and handles message sending errors gracefully.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-check-the-frontend-chat-hooks-usechats-and-ensure-they-correctly-handle-message-sending-error-states-and-cache-invalidation-verify-that-the-conversationscreen-component-properly-integrates-with-these-hooks-and-updates-the-ui-based-on-mutation-status",
+      "title": "Check the frontend chat hooks (useChats) and ensure they correctly handle message sending, error states, and cache invalidation. Verify that the ConversationScreen component properly integrates with these hooks and updates the UI based on mutation status.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Home feed screen with modern dark theme and gradient colors",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Upload screen for photos, videos, and notes",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Chat screen for messaging friends",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Profile screen with user information",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Language selection screen supporting multiple Indian languages",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Create backend data models and API endpoints to support posts (photos, videos, notes), user profiles, and language preferences. Implement create, read, update, and delete operations for posts and user data.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Add Reels/Stories feature for short video content",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Group chat functionality for multiple people",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Privacy settings for chat conversations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Voice and video call functionality",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Voice message support in chat",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-19",
+      "summary": "Customizable AI themes for chat interface",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "24/7 help service and support system",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-22",
+      "summary": "Verify that the backend chat endpoints (createChat, sendMessage) are functioning correctly and returning appropriate responses. Check for any authentication issues, permission problems, or data validation errors that might prevent messages from being sent or received.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "ShareNow",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

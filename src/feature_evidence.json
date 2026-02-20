@@ -1,0 +1,50 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-investigate-and-fix-the-chat-messaging-functionality-that-is-currently-not-working-verify-that-messages-can-be-sent-and-received-in-both-individual-and-group-conversations-ensure-the-conversationscreen-properly-displays-sent-messages-updates-the-message-list-in-real-time-and-handles-message-sending-errors-gracefully",
+      "featureTitle": "Investigate and fix the chat messaging functionality that is currently not working. Verify that messages can be sent and received in both individual and group conversations. Ensure the ConversationScreen properly displays sent messages, updates the message list in real-time, and handles message sending errors gracefully.",
+      "files": [
+        "frontend/src/components/VoiceMessageRecorder.tsx",
+        "frontend/src/hooks/useChats.ts",
+        "frontend/src/pages/ConversationScreen.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0",
+        "camera@1.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-check-the-frontend-chat-hooks-usechats-and-ensure-they-correctly-handle-message-sending-error-states-and-cache-invalidation-verify-that-the-conversationscreen-component-properly-integrates-with-these-hooks-and-updates-the-ui-based-on-mutation-status",
+      "featureTitle": "Check the frontend chat hooks (useChats) and ensure they correctly handle message sending, error states, and cache invalidation. Verify that the ConversationScreen component properly integrates with these hooks and updates the UI based on mutation status.",
+      "files": [
+        "frontend/src/hooks/useChats.ts",
+        "frontend/src/pages/ConversationScreen.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0",
+        "camera@1.0.0"
+      ],
+      "testIds": [
+        "REQ-18"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
